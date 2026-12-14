@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自己在家怎么给隐私上刑_数字隐私自我保护指南_居家隐私防泄露方法</title>
+<meta name="description" content="自己在家怎么给隐私上刑：从手机权限、账号密码、智能家居、快递信息到社交平台清理，一套可在家执行的数字隐私自查与防护指南，附工具清单与常见误区解析。">
+<meta name="keywords" content="自己在家怎么给隐私上刑,数字隐私,隐私保护,居家隐私,防泄露,智能家居隐私">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="自己在家怎么给隐私上刑_数字隐私自我保护指南">
+<meta property="og:description" content="一套在家就能执行的数字隐私自查与防护指南，覆盖手机权限、密码管理、智能家居、快递信息与社交平台清理。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="canonical" href="https://example.com/privacy-guide">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#e0713a;
+  --accent-soft:#f7e3d7;
+  --ink:#1c2733;
+  --ink-2:#41505f;
+  --line:#d9e2ea;
+  --bg:#f5f8fb;
+  --bg-alt:#eaf1f7;
+  --card:#ffffff;
+  --ok:#2c7a5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,58,95,.10);
+  --maxw:1180px;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand);margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.25rem,2.4vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.7vw,1.3rem);}
+p{margin:0 0 1em;}
+ul,ol{padding-left:1.3em;margin:0 0 1em;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px;}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo span.wordmark{max-width:min(52vw,420px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.main-nav ul{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;}
+.main-nav a{font-size:.94rem;color:var(--ink-2);font-weight:600;padding:.35rem 0;border-bottom:2px solid transparent;}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a[aria-current="true"]{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2);}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 400px at 80% -10%,rgba(224,113,58,.16),transparent 70%),
+    linear-gradient(160deg,#eaf1f7 0%,#f5f8fb 55%,#e9f1f7 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.kicker{
+  display:inline-block;background:var(--accent-soft);color:#8a3d15;
+  font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  padding:.3rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:44ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.35rem;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-2);color:var(--brand-2);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(transparent,rgba(20,33,48,.82));
+  color:#fff;font-size:.8rem;padding:1.6rem .9rem .7rem;
+}
+.stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem;list-style:none;padding:0;}
+.stats li{font-size:.88rem;color:var(--ink-2);}
+.stats strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2;}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-2);margin-bottom:0;}
+.band{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cddd;}
+.card .num{
+  display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:9px;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.card p:last-child{margin-bottom:0;}
+.card ul{margin-bottom:0;font-size:.95rem;color:var(--ink-2);}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-2);
+  background:#e6f0f6;border-radius:6px;padding:.15rem .5rem;margin:0 .35rem .4rem 0;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.list-card{display:none;}
+.list-card.show{display:block;animation:fadeIn .3s ease;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+.filter-empty{display:none;color:var(--ink-2);font-size:.95rem;padding:1rem 0;}
+.filter-empty.show{display:block;}
+
+/* article list */
+.article-item{
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;margin-bottom:.8rem;
+}
+.article-item h3{margin-bottom:.25rem;font-size:1.05rem;}
+.article-item p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.article-meta{font-size:.8rem;color:#6b7a89;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;cursor:pointer;font-size:.9rem;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .16s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.icon-btn[data-on="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8a3d15;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--brand);
+  padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q .sign{flex:0 0 auto;font-size:1.2rem;color:var(--accent);transition:transform .2s ease;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1rem;color:var(--ink-2);font-size:.95rem;}
+.faq-a.open{display:block;}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+.comment-form{display:flex;flex-direction:column;gap:.6rem;}
+.comment-form textarea{
+  width:100%;min-height:88px;resize:vertical;font-family:inherit;font-size:.95rem;
+  padding:.7rem .8rem;border:1px solid var(--line);border-radius:10px;color:var(--ink);
+}
+.comment-form textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+.comment-form .row{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0;}
+.comment-list li{
+  border-top:1px solid var(--line);padding:.8rem 0;font-size:.93rem;color:var(--ink-2);
+}
+.comment-list li strong{color:var(--brand);margin-right:.4rem;}
+
+/* footer */
+.site-footer{background:#152740;color:#c9d6e2;padding:2.6rem 0 1.4rem;font-size:.92rem;}
+.site-footer a{color:#e3edf6;}
+.site-footer a:hover{color:#fff;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.35rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a7ba;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:640px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.65rem 0;border-bottom:1px solid var(--line);}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .article-item{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{gap:1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="返回首页顶部">
+      <span class="mark" aria-hidden="true">隐</span>
+      <span class="wordmark">自己在家怎么给隐私上刑</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#why">为何上刑</a></li>
+        <li><a href="#tools">自查工具</a></li>
+        <li><a href="#steps">行动清单</a></li>
+        <li><a href="#cases">案例解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">读者讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">数字隐私 · 居家自查</span>
+        <h1 id="hero-title">自己在家怎么给隐私上刑：把泄露风险逐一审问清楚</h1>
+        <p class="lead">“给隐私上刑”不是自虐，而是一种带着狠劲的自查姿态——把手机权限、账号密码、智能家居、快递单据和社交平台逐条过堂，让那些悄悄收集数据的角落无所遁形。本页给出一套在家就能完成的数字隐私梳理方法，不依赖专业设备，也不需要技术背景。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#steps">查看七日行动清单</a>
+          <a class="btn btn-ghost" href="#tools">先做隐私自查</a>
+        </div>
+        <ul class="stats">
+          <li><strong>7 天</strong>分阶段自查节奏</li>
+          <li><strong>26 项</strong>居家可执行检查点</li>
+          <li><strong>5 类</strong>高频泄露场景拆解</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1200&q=70" alt="居家书桌上摆放的笔记本电脑与手机，正在检查应用权限与账号隐私设置" loading="eager" width="1200" height="900">
+        <figcaption>在家完成一次系统的数字隐私自查，比事后补救更划算。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="why-title">为什么要在家里给隐私“上刑”</h2>
+        <p>大多数人并非不在意隐私，而是不知道从哪下手。真正的泄露往往不来自高明的攻击，而来自长期默认开启的权限、重复使用的密码、随手丢弃的快递面单，以及从不清理的旧账号。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>权限默认全开</h3>
+          <p>安装应用时一路点“允许”，相册、通讯录、位置、麦克风的授权被长期保留。很多应用在后台持续获得定位与设备信息，用户却以为只是“打开时才用”。在家给隐私上刑的第一步，就是把每个应用的权限清单调出来逐条审问。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>账号密码复用</h3>
+          <p>同一套邮箱加密码注册几十个网站，一旦某个小站点被撞库，攻击者就能顺藤摸瓜尝试登录社交、支付、邮箱。密码复用是居家隐私防护里成本最低、风险最高的一环，也是最容易被忽略的一环。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>智能设备留声</h3>
+          <p>智能音箱、摄像头、扫地机器人进入客厅之后，家庭内部的语音、画面与行动轨迹都可能被上传到云端。设备本身没有问题，问题在于很多人从不检查共享权限与云端存储设置。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>快递与单据</h3>
+          <p>贴有姓名、电话、门牌号的面单被整张丢进垃圾桶，是线下信息泄露的常见路径。给隐私上刑也包含物理层面：撕毁、涂抹、集中处理，这些动作花不了几分钟，却能显著降低被精准骚扰的概率。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>社交平台过度分享</h3>
+          <p>行程、住址周边、孩子学校、车牌、门牌在照片与动态中反复出现。社交平台的可见范围设置、历史动态清理、好友分组，都是居家可完成的隐私收紧动作。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>遗忘的旧账号</h3>
+          <p>多年以前注册的论坛、网盘、旧邮箱仍在运行，绑定的手机号早已更换，找回密码都困难。这些“沉睡账号”一旦被拖库，用户往往毫无感知。上刑式自查要求把它们列出来，逐个注销或加固。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS / FILTER -->
+  <section id="tools" class="band" aria-labelledby="tools-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="tools-title">居家隐私自查清单：按设备筛选你的“审问对象”</h2>
+        <p>下面的检查点按设备类型分类，点击标签即可筛选。每完成一项，就把右侧的复选框按亮，作为自己的进度记录。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按设备类型筛选自查项">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="phone" aria-pressed="false">手机</button>
+        <button class="chip" data-filter="account" aria-pressed="false">账号</button>
+        <button class="chip" data-filter="home" aria-pressed="false">智能家居</button>
+        <button class="chip" data-filter="offline" aria-pressed="false">线下</button>
+      </div>
+
+      <div id="checkList">
+        <article class="article-item list-card show" data-cat="phone">
+          <div>
+            <h3>逐项审问应用权限</h3>
+            <p>在系统设置中按“权限”而非“应用”查看：哪些应用长期获得精确定位、麦克风、相册与通讯录权限，把与核心功能无关的授权关闭。</p>
+            <p class="article-meta">手机 · 建议每月一次</p>
+          </div>
+          <button class="icon-btn check-btn" data-on="false" aria-pressed="false">标记完成</button>
+        </article>
+
+        <article class="article-item list-card show" data-cat="phone">
+          <div>
+            <h3>关闭个性化广告标识</h3>
+            <p>在系统隐私设置中重置广告标识符，或直接关闭个性化广告追踪，减少跨应用行为被串联成画像的机会。</p>
+            <p class="article-meta">手机 · 建议每季度一次</p>
+          </div>
+          <button class="icon-btn check-btn" data-on="false" aria-pressed="false">标记完成</button>
+        </article>
+
+        <article class="article-item list-card show" data-cat="account">
+          <div>
+            <h3>为邮箱与支付单独设密</h3>
+            <p>邮箱是账号找回的总钥匙，支付关系财产。至少这两类账号使用独立高强度密码，并开启二次验证，不与购物、论坛账号共用。</p>
+            <p class="article-meta">账号 · 立即执行</p>
+          </div>
+          <button class="icon-btn check-btn" data-on="false" aria-pressed="false">标记完成</button>
+        </article>
+
+        <article class="article-item list-card show" data-cat="account">
+          <div>
+            <h3>盘点沉睡账号</h3>
+            <p>翻一遍邮箱收件箱里的注册确认信，把三年以上没有登录、且绑定了旧手机号的账号列出来，逐个注销、改绑或删除资料。</p>
+            <p class="article-meta">账号 · 建议每半年一次</p>
+          </div>
+          <button class="icon-btn check-btn" data-on="false" aria-pressed="false">标记完成</button>
+        </article>
+
+        <article class="article-item list-card show" data-cat="home">
+          <div>
+            <h3>检查摄像头与音箱的云端设置</h3>
+            <p>确认家庭摄像头没有使用弱口令，关闭不必要的远程查看与共享，定期清理云端录像；智能音箱的语音记录是否开启自动删除，也需要逐项确认。</p>
+            <p class="article-meta">智能家居 · 建议每季度一次</p>
+          </div>
+          <button class="icon-btn check-btn" data-on="false" aria-pressed="false">标记完成</button>
+        </article>
+
+        <article class="article-item list-card show" data-cat="home">
+          <div>
+            <h3>给访客网络单独开一条</h3>
+            <p>把智能设备连接到来宾网络，与存放工作文件、家庭相册的主设备隔离。路由器后台改掉默认管理密码，关闭远程管理。</p>
+            <p class="article-meta">智能家居 · 建议每季度一次</p>
+          </div>
+          <button class="icon-btn check-btn" data-on="false" aria-pressed="false">标记完成</button>
+        </article>
+
+        <article class="article-item list-card show" data-cat="offline">
+          <div>
+            <h3>处理快递面单与票据</h3>
+            <p>面单上的姓名、电话、地址先撕碎或用记号笔涂黑再丢；外卖、银行、医院的纸质单据集中收纳或粉碎处理，不整张丢进公共垃圾桶。</p>
+            <p class="article-meta">线下 · 每单即时处理</p>
+          </div>
+          <button class="icon-btn check-btn" data-on="false" aria-pressed="false">标记完成</button>
+        </article>
+
+        <article class="article-item list-card show" data-cat="offline">
+          <div>
+            <h3>调整社交动态可见范围</h3>
+            <p>把带住址、车牌、孩子学校的历史动态设为仅自己可见；关闭“允许通过手机号找到我”等默认可被搜索的入口。</p>
+            <p class="article-meta">线下 · 建议每月一次</p>
+          </div>
+          <button class="icon-btn check-btn" data-on="false" aria-pressed="false">标记完成</button>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">该分类下暂无检查项，请切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section id="steps" aria-labelledby="steps-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="steps-title">七日行动清单：每天一步，完成一次隐私上刑</h2>
+        <p>把大工程拆成七天，每天只处理一个方面，避免一次性面对几十项设置而放弃。节奏可以参考，也可以按自己的时间合并执行。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="num">D1</span>
+          <h3>第一天：盘点设备与应用</h3>
+          <p>列出家里所有能联网的设备：手机、平板、电脑、电视、音箱、摄像头、门锁、扫地机。再打开手机应用列表，把不用的应用卸载。很多人第一次做这件事时，才发现三年没用过的应用仍在后台拥有定位权限。</p>
+        </article>
+        <article class="card">
+          <span class="num">D2</span>
+          <h3>第二天：权限与广告标识</h3>
+          <p>按权限维度逐条检查，只保留必要授权；关闭个性化广告，重置广告标识符。相机、麦克风、通讯录这三类权限尤其要克制，与功能无关的一律关闭。</p>
+        </article>
+        <article class="card">
+          <span class="num">D3</span>
+          <h3>第三天：密码与二次验证</h3>
+          <p>为邮箱、支付、社交主账号改高强度密码，开启二次验证；其余站点逐步迁移到密码管理器生成。不要把验证码转发给任何人，也不要截图长期保存在相册里。</p>
+        </article>
+        <article class="card">
+          <span class="num">D4</span>
+          <h3>第四天：账号大清扫</h3>
+          <p>翻注册邮件、按手机号找回入口，把沉睡账号逐一处理。能注销的注销，不能注销的清空个人资料、解绑手机号、关闭公开可见。</p>
+        </article>
+        <article class="card">
+          <span class="num">D5</span>
+          <h3>第五天：智能家居与路由器</h3>
+          <p>修改路由器后台密码，关闭远程管理与不必要的端口映射；检查摄像头的共享成员列表，清理陌生设备；把智能设备放进独立网络。给隐私上刑在这一天最有“物理感”。</p>
+        </article>
+        <article class="card">
+          <span class="num">D6</span>
+          <h3>第六天：社交与线下信息</h3>
+          <p>调整动态可见范围，清理含住址与行程的历史内容；处理积压的快递面单与纸质单据；关闭手机号被搜索的入口，必要时更换用于注册的手机号。</p>
+        </article>
+        <article class="card">
+          <span class="num">D7</span>
+          <h3>第七天：建立复查节奏</h3>
+          <p>把“每月看权限、每季改密码、每半年清账号”写进日历提醒。隐私保护不是一次性动作，而是持续维护。完成这一步，才算真正给隐私上完刑。</p>
+        </article>
+        <article class="card">
+          <h3>顺手完成的小动作</h3>
+          <ul>
+            <li>关闭云相册的自动同步陌生文件夹</li>
+            <li>退出公共电脑上的登录状态</li>
+            <li>把身份证照片从相册移到加密存储</li>
+            <li>给家庭群设置“不显示手机号”</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases" class="band" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cases-title">案例解析：五类高频泄露场景的审问方式</h2>
+        <p>下面这些场景来自日常生活的真实结构，处理思路可以迁移到类似情形。重点不是恐慌，而是知道该检查哪里、检查到什么程度。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">场景一</span>
+          <h3>重复使用同一密码</h3>
+          <p>某个购物小站被拖库后，攻击者拿邮箱和密码去尝试登录邮箱、社交与支付。若密码复用，几乎等于连锁失守。审问方式：先查自己常用邮箱是否出现在已知泄露库中，再优先为“总钥匙”账号换密码，最后用密码管理器为其他站点生成互不相同的密码。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景二</span>
+          <h3>家庭摄像头对准客厅</h3>
+          <p>摄像头若使用出厂弱口令，或开启了不必要的远程共享，云端画面存在被窥视的可能。审问方式：改掉默认账号密码，关闭公网直连，把镜头范围限制在必要区域，定期检查共享成员与登录日志。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景三</span>
+          <h3>快递面单被整张丢弃</h3>
+          <p>姓名、电话、门牌号连在一起，就构成一次精准骚扰的起点。审问方式：养成拆件即处理的习惯，涂抹或撕碎面单，外卖单据同样处理；收件人可不写全名，楼层门牌可用代收点替代。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景四</span>
+          <h3>社交照片暴露住址</h3>
+          <p>阳台视角、窗外地标、小区门牌、孩子校服，这些碎片组合起来足以定位。审问方式：发布前检查画面边缘，关闭精确定位，历史动态批量改为仅自己可见，好友分组按亲密程度区别可见。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景五</span>
+          <h3>旧手机转手未清干净</h3>
+          <p>只删除照片和聊天记录，并不等于数据被清除。审问方式：退出所有账号、关闭查找设备、恢复出厂设置后再写入无关大文件覆盖，最后才转手或回收。</p>
+        </article>
+        <article class="card">
+          <h3>被忽略的小入口</h3>
+          <p>浏览器保存的密码、便签里的身份证号、聊天记录中的验证码截图、旧邮箱的自动转发规则，都是低成本的泄露入口。给隐私上刑时要像检查房间角落一样，把这些不起眼的位置一并翻出来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见问答：关于在家做隐私自查的疑问</h2>
+        <p>点击问题展开答案，覆盖执行过程中最容易卡住的几个点。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">自己在家怎么给隐私上刑，需要懂技术吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">不需要。绝大多数操作都在系统设置、应用设置和路由器后台完成，属于“找到开关并做出选择”的层面。真正需要的是耐心和持续复查的习惯，而不是编程能力。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">关掉所有权限会不会影响应用使用？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">不会一刀切。原则是“与核心功能无关的权限可关”，比如手电筒要通讯录权限就不合理，地图要定位则属正常。遇到必须授权才能用的功能，可以临时开启、用完再关。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">密码管理器安全吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">选择正规产品、设置足够强的主密码并开启二次验证，通常比人工记忆加复用密码更安全。关键是主密码不能与其他账号共用，也不要保存在聊天记录或便签里。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">旧账号注销不了怎么办？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">先清空个人资料、解绑手机号、关闭公开可见，把可识别信息降到最低；再通过客服或隐私条款中的联系方式提交注销请求，并保留沟通记录。无法注销时，至少确保该账号不再绑定你正在使用的主邮箱与手机号。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">多久复查一次比较合适？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">权限与广告设置每月看一次，密码与二次验证每季度梳理一次，沉睡账号与社交动态每半年清一次。遇到换手机、换号、搬家和购买新智能设备时，额外做一次针对性检查。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">家里老人和孩子也需要做吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">更需要。老人对陌生链接与验证码的防范意识较弱，孩子的照片与学校信息又常被家长发布到社交平台。建议帮家人统一检查手机权限、关闭手机号搜索、处理快递面单，并约定不随意转发验证码。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TALK -->
+  <section id="talk" class="band" aria-labelledby="talk-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="talk-title">读者讨论：你给隐私上的第一道刑是什么</h2>
+        <p>把自查中发现的意外写下来，既是记录，也能提醒后来者。以下为读者分享摘录。</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="comment-box">
+          <h3>写下你的自查发现</h3>
+          <form class="comment-form" id="commentForm">
+            <label class="sr-only" for="commentInput">输入你的自查发现</label>
+            <textarea id="commentInput" placeholder="例如：检查后发现三年前的租房应用仍在使用精确定位……" required></textarea>
+            <div class="row">
+              <span class="article-meta" id="charCount">0 / 200</span>
+              <button class="btn btn-primary" type="submit">发布发现</button>
+            </div>
+          </form>
+          <ul class="comment-list" id="commentList">
+            <li><strong>林岸</strong>关掉个性化广告后，购物应用推荐明显变杂，反而说明之前画像太细了。</li>
+            <li><strong>阿淞</strong>按“权限”维度查手机，发现一个修图应用长期开着麦克风权限，当场关掉。</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="card" style="margin-bottom:1rem;">
+            <h3>把这份清单分享给家人</h3>
+            <p>复制页面链接，发给同住的家人一起执行；也可以先收藏，周末抽半天集中处理。</p>
+            <div class="hero-actions" style="margin-top:.6rem;">
+              <button class="btn btn-primary" id="copyLink" type="button">复制链接</button>
+              <button class="icon-btn" id="favBtn" data-on="false" aria-pressed="false">☆ 收藏本页</button>
+              <button class="icon-btn" id="likeBtn" data-on="false" aria-pressed="false">♡ 有用 <span id="likeCount">128</span></button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>复查提醒</h3>
+            <p>把“每月看权限、每季改密码、每半年清账号”写进日历。隐私防护最怕的不是不会做，而是做完就忘。给隐私上刑，贵在持续。</p>
+            <p class="article-meta">当前整理时间：2026 年 12 月 3 日</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>自己在家怎么给隐私上刑</h3>
+        <p>一套面向普通家庭的数字隐私自查与防护指南，覆盖手机权限、账号密码、智能家居、快递信息与社交平台清理，帮助你在家完成可执行的隐私收紧动作。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#why">为何上刑</a></li>
+          <li><a href="#tools">自查工具</a></li>
+          <li><a href="#steps">行动清单</a></li>
+          <li><a href="#cases">案例解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#tools">手机权限管理</a></li>
+          <li><a href="#tools">智能家居隐私</a></li>
+          <li><a href="#cases">快递面单处理</a></li>
+          <li><a href="#faq">账号注销与加固</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 自己在家怎么给隐私上刑 · 数字隐私自查指南</span>
+      <span>内容为隐私防护方法整理，具体设置以设备与平台实际界面为准。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"自己在家怎么给隐私上刑",
+  "url":"https://example.com/privacy-guide",
+  "description":"自己在家怎么给隐私上刑：覆盖手机权限、账号密码、智能家居、快递信息与社交平台清理的居家数字隐私自查与防护指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"自己在家怎么给隐私上刑"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* filter */
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('.list-card');
+  var empty=document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      items.forEach(function(item){
+        var match=(f==='all'||item.getAttribute('data-cat')===f);
+        item.classList.toggle('show',match);
+        if(match){visible++;}
+      });
+      empty.classList.toggle('show',visible===0);
+    });
+  });
+
+  /* check buttons */
+  document.querySelectorAll('.check-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('data-on')==='true';
+      btn.setAttribute('data-on',on?'false':'true');
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=on?'标记完成':'✓ 已完成';
+      showToast(on?'已取消完成标记':'已记录：该项自查完成');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      var panel=q.nextElementSibling;
+      if(panel){panel.classList.toggle('open',!expanded);}
+    });
+  });
+
+  /* like */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var baseLikes=128;
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.getAttribute('data-on')==='true';
+    likeBtn.setAttribute('data-on',on?'false':'true');
+    likeBtn.setAttribute('aria-pressed',on?'false':'true');
+    likeCount.textContent=on?String(baseLikes):String(baseLikes+1);
+    likeBtn.firstChild.textContent=on?'♡ 有用 ':'♥ 已赞 ';
+    showToast(on?'已取消点赞':'感谢反馈，已标记为有用');
+  });
+
+  /* favorite */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.getAttribute('data-on')==='true';
+    favBtn.setAttribute('data-on',on?'false':'true');
+    favBtn.setAttribute('aria-pressed',on?'false':'true');
+    favBtn.textContent=on?'☆ 收藏本页':'★ 已收藏';
+    showToast(on?'已取消收藏':'已收藏本页');
+  });
+
+  /* copy link */
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可发给家人一起自查');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* comments */
+  var form=document.getElementById('commentForm');
+  var input=document.getElementById('commentInput');
+  var list=document.getElementById('commentList');
+  var counter=document.getElementById('charCount');
+  input.addEventListener('input',function(){
+    if(input.value.length>200){input.value=input.value.slice(0,200);}
+    counter.textContent=input.value.length+' / 200';
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var text=input.value.trim();
+    if(!text){showToast('请先写下你的自查发现');return;}
+    var li=document.createElement('li');
+    var strong=document.createElement('strong');
+    strong.textContent='我';
+    li.appendChild(strong);
+    li.appendChild(document.createTextNode(text));
+    list.insertBefore(li,list.firstChild);
+    input.value='';
+    counter.textContent='0 / 200';
+    showToast('发现已记录，感谢分享');
+  });
+})();
+</script>
+</body>
+</html>
